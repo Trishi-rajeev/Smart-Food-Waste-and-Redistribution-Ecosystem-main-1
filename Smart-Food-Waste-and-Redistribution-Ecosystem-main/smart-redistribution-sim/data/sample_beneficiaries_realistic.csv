@@ -1,0 +1,21 @@
+id_beneficiary,name,address,priority_need,phone
+1,Banque Alimentaire Tunis,Tunis,faible,70538743
+2,Croissant Rouge Tunisien,Tunisien,faible,70237519
+3,Centre Solidarite Sousse,Sousse,moyenne,70570039
+4,SOS Enfants Sfax,Sfax,haute,70281843
+5,Foyer Nour Gabes,Gabes,haute,70562177
+6,Dar El Khir Bizerte,Bizerte,moyenne,70238307
+7,Maison de l'Espoir Monastir,Monastir,haute,70296870
+8,Centre Al Amal Kef,Kef,haute,70506109
+9,Association Sourire Mahdia,Mahdia,haute,70706875
+10,Fondation El Baraka Nabeul,Nabeul,moyenne,70462838
+11,Association Ettadamoun Medenine,Medenine,moyenne,70245715
+12,Entraide Sociale Ariana,Ariana,faible,70121205
+13,Foyer Nour Tataouine,Tataouine,moyenne,70475655
+14,Centre Solidarite Zaghouan,Zaghouan,faible,70786689
+15,Main dans la Main Tozeur,Tozeur,moyenne,70123012
+16,Secours Humanitaire Siliana,Siliana,faible,70590485
+17,Espoir et Vie Jendouba,Jendouba,faible,70412383
+18,Association Kasserine Solidaire,Solidaire,haute,70223513
+19,Fondation Nour Beja,Beja,haute,70532074
+20,Maison Dar Ettoufic Kebili,Kebili,faible,70729931

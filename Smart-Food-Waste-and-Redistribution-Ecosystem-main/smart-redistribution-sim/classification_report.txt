@@ -1,0 +1,17 @@
+                 precision    recall  f1-score   support
+
+       couscous       0.00      0.00      0.00         0
+       haricots       0.00      0.00      0.00         1
+        lasagne       1.00      1.00      1.00         3
+        oranges       1.00      1.00      1.00         2
+           pain       0.00      0.00      0.00         1
+pommes de terre       1.00      1.00      1.00         1
+           thon       0.00      0.00      0.00         0
+        tomates       0.00      0.00      0.00         1
+  viande hachee       1.00      1.00      1.00         1
+
+       accuracy                           0.70        10
+      macro avg       0.44      0.44      0.44        10
+   weighted avg       0.70      0.70      0.70        10
+
+Accuracy: 0.7

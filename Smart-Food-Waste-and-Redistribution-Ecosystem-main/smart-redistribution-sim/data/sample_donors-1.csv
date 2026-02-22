@@ -1,0 +1,11 @@
+id_donor,name,email,password,address,phone
+1,Supermarche Aziza,aziza@don.tn,aziza123,Tunis,71234567
+2,Carrefour Menzah,carrefour@don.tn,carrefour123,Ariana,71345678
+3,Monoprix Ennasr,monoprix@don.tn,monoprix123,Ennasr,71456789
+4,Restaurant Dar Zarrouk,zarrouk@don.tn,zarrouk123,La Marsa,71567890
+5,Hotel Majestic,majestic@don.tn,majestic123,Centre-Ville,71678901
+6,Geant Tunis City,geant@don.tn,geant123,Tunis,71789012
+7,Cafe El Mrabet,mrabet@don.tn,mrabet123,Sidi Bou Said,71890123
+8,Palais des Delices,delices@don.tn,delices123,La Soukra,71901234
+9,Boulangerie Le Pain Dore,pain@don.tn,pain123,Manar,72012345
+10,Epicerie Nour,nour@don.tn,nour123,La Goulette,72123456
